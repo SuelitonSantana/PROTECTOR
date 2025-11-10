@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastre-se</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h3>PET PROTECTOR</h3>
+      </div>
+      <div class="form-container">
+        <div class="form-header">
+          <p>Formulário</p>
+        </div>
+        <div class="form-body">
+          <h1 class="form-title">Preencha o campo abaixo!</h1>
+
+          <form>
+            <div class="box-input">
+              <label for="title"
+                >Nome:<span class="required-field">*</span></label
+              ><input
+                type="text"
+                name="title"
+                id="title"
+                class="block"
+                placeholder="Digite o nome completo"
+                minlength="1"
+                maxlength="30"
+                required
+              />
+            </div>
+            <div class="box-input">
+              <label for="price">CPF<span class="required-field">*</span></label
+              ><input
+                type="number"
+                name="price"
+                id="price"
+                class="block"
+                placeholder="XXX.XXX.XXX-XX"
+                required
+              />
+            </div>
+            <div class="box-input">
+              <label for="purchase_date"
+                >Data de Nascimento:<span class="required-field">*</span></label
+              ><input
+                type="date"
+                name="purchase_date"
+                id="purchase_date"
+                class="block"
+                required
+              />
+            </div>
+            <div class="box-input">
+              <label for="title"
+                >E-mail:<span class="required-field">*</span></label
+              ><input
+                type="text"
+                name="title"
+                id="title"
+                class="block"
+                placeholder="Digite seu E-mail"
+                minlength="1"
+                maxlength="30"
+                required
+              />
+            </div>
+            <div class="box-input">
+              <label for="brand"
+                >Telefone Principal<span class="required-field">*</span></label
+              ><input
+                type="text"
+                name="brand"
+                id="brand"
+                class="block"
+                placeholder="(DD)xxxxxxxxxx"
+                required
+              />
+            </div>
+            <div class="box-input">
+              <label for="model"
+                >Endereço<span class="required-field">*</span></label
+              ><input
+                type="text"
+                name="model"
+                id="model"
+                class="block"
+                placeholder="Digite o Endereço completo"
+                required
+              />
+            </div>
+            <div class="box-input">
+              <label for="mileage"
+                >Número:<span class="required-field">*</span></label
+              ><input
+                type="number"
+                name="mileage"
+                id="mileage"
+                class="block"
+                placeholder="Digite o número e complemento"
+                required
+              />
+            </div>
+
+            <div class="box-input">
+              <p>Tipo de Planos <span class="required-field">*</span></p>
+              <input type="radio" id="basico" name="gear" />
+              <label for="manual">Básico</label>
+              <input type="radio" id="intermed" nome="gear" />
+              <label for="auto">Intermédiario</label>
+              <input type="radio" id="avancado" nome="gear" />
+              <label for="auto">Avançado</label>
+            </div>
+            <!-- primeiras opções -->
+
+            <div class="box-input">
+              <p class="info">"Descreva as características do seu pet"</p>
+
+              <div class="box-input">
+                <label for="title"
+                  >Nome:<span class="required-field">*</span></label
+                ><input
+                  type="text"
+                  name="title"
+                  id="title"
+                  class="block"
+                  placeholder="Digite nome do Pet"
+                  minlength="1"
+                  maxlength="30"
+                  required
+                />
+              </div>
+
+              <div class="box-input">
+                <label for="purchase_date"
+                  >Data de Nascimento:<span class="required-field"
+                    >*</span
+                  ></label
+                ><input
+                  type="date"
+                  name="purchase_date"
+                  id="purchase_date"
+                  class="block"
+                  required
+                />
+              </div>
+              <label for="title"
+                  >Cor:<span class="required-field">*</span></label
+                ><input
+                  type="text"
+                  name="title"
+                  id="title"
+                  class="block"
+                  placeholder="Digite a Cor "
+                  minlength="1"
+                  maxlength="30"
+                  required
+                />
+              </div>
+              <div class="box-input">
+                <label for="brand"
+                  >Características<span class="required-field">*</span></label
+                ><input
+                  type="text"
+                  name="brand"
+                  id="brand"
+                  class="block"
+                  placeholder="Digite detalhes de Nascimento"
+                  required
+                />
+              </div>
+              <div class="box-input">
+                <label for="model"
+                  >Peso<span class="required-field">*</span></label
+                ><input
+                  type="text"
+                  name="model"
+                  id="model"
+                  class="block"
+                  placeholder="Quantos kg "
+                  required
+                />
+              </div>
+              <p>Fotos do Pet<span class="riquired-field">*</span></p>
+              <input
+                type="file"
+                multiple
+                accept="image/png, image/jpg"
+                id="images"
+                name="image"
+                required
+              />
+            </div>
+            <input type="submit" value="Enviar" class="btn-submit" />
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
