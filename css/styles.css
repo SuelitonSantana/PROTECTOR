@@ -9,7 +9,6 @@ body {
 }
 h1,
 h2,
-h3,
 h4,
 h5 {
   color: #333;
@@ -42,8 +41,9 @@ textarea {
   text-align: center;
 }
 .header h3 {
-  color: #000;
+  color: #7f8c8d;
   margin-top: 0;
+  text-shadow: #07a707;
 }
 /* form container */
 .form-container {
